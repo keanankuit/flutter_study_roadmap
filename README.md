@@ -1,17 +1,25 @@
 # flutter_study_roadmap
 
-A new Flutter project.
+Self-guided Flutter learning track. You learn by building one real app — `FlutterRoadmap`, a study tracker that tracks its own progress through [roadmap.sh/flutter](https://roadmap.sh/flutter).
 
-## Getting Started
+→ Start here: **[STUDY.md](STUDY.md)**
 
-This project is a starting point for a Flutter application.
+## Layout
 
-A few resources to get you started if this is your first Flutter project:
+- [STUDY.md](STUDY.md) — entry point, rules, progress tracker
+- [docs/roadmap/](docs/roadmap/README.md) — 14 phases, one folder each
+- `lib/` — your code (starter only for now; you replace it in Phase 05)
+- `test/` — your tests (you add these in Phase 11)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How to work
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Open [STUDY.md](STUDY.md). Read "How this works".
+2. Open [Phase 01](docs/roadmap/01-dev-environment/README.md).
+3. Do the exercises yourself. Commit. Tick the checklist. Move on.
+4. Use the AI for hints and reviews. Not for code.
+
+## Flutter docs shortcuts
+
+- https://docs.flutter.dev
+- https://dart.dev
+- https://pub.dev
